@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-23T19:55:55Z",
-  "count": 1710,
+  "updated_at": "2026-11-30T20:55:01Z",
+  "count": 1760,
   "apps": [
     {
       "app_name": "LEGO® DUPLO® MARVEL",
@@ -71,7 +71,7 @@
       "pricing_model": "1 offer set across month",
       "mrr": "$3.07M",
       "mrr_num": 3.07,
-      "rating": 4.67,
+      "rating": 4.66,
       "versions_count": 10,
       "offers": [
         {
@@ -98,7 +98,7 @@
       "pricing_model": "1 offer set across week",
       "mrr": "$2.13M",
       "mrr_num": 2.13,
-      "rating": 4.01,
+      "rating": 4.0,
       "versions_count": 2,
       "offers": [
         {
@@ -279,7 +279,7 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/tidal-music-hifi-sound-913943275.md"
     },
     {
-      "app_name": "Lightroom: AI Photo Editor",
+      "app_name": "Lightroom Photo Editor & Video",
       "app_id": 878783582,
       "developer": "Adobe Inc.",
       "category": "Photo & Video",
@@ -305,11 +305,11 @@
       ],
       "screenshots_count": 0,
       "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Lightroom:-AI-Photo-Editor-us?id=116&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "app_detail_url": "https://www.paywallpro.app/apps/Lightroom-Photo-Editor-&-Video-us?id=116&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
       "has_free_trial": true,
       "monthly_price_num": 6.99,
-      "source_file": "lightroom-ai-photo-editor-878783582.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/lightroom-ai-photo-editor-878783582.md"
+      "source_file": "lightroom-photo-editor-and-video-878783582.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/lightroom-photo-editor-and-video-878783582.md"
     },
     {
       "app_name": "Peloton: Fitness & Workouts",
@@ -564,7 +564,7 @@
       "pricing_model": "1 offer set across month, year",
       "mrr": "$756.00K",
       "mrr_num": 0.756,
-      "rating": 4.63,
+      "rating": 4.64,
       "versions_count": 3,
       "offers": [
         {
@@ -597,7 +597,7 @@
       "pricing_model": "1 offer set across week, month, year",
       "mrr": "$752.12K",
       "mrr_num": 0.75212,
-      "rating": 4.26,
+      "rating": 4.25,
       "versions_count": 4,
       "offers": [
         {
@@ -1102,7 +1102,7 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/youtube-music-1017492454.md"
     },
     {
-      "app_name": "Norton 360 Security & VPN",
+      "app_name": "Norton 360 Mobile Security VPN",
       "app_id": 1278474169,
       "developer": "Gen Digital Inc.",
       "category": "Utilities",
@@ -1110,7 +1110,7 @@
       "pricing_model": "2 offer sets across year",
       "mrr": "$572.85K",
       "mrr_num": 0.57285,
-      "rating": 4.66,
+      "rating": 4.65,
       "versions_count": 6,
       "offers": [
         {
@@ -1123,11 +1123,11 @@
       ],
       "screenshots_count": 0,
       "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Norton-360-Security-&-VPN-us?id=235&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "app_detail_url": "https://www.paywallpro.app/apps/Norton-360-Mobile-Security-VPN-us?id=235&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
       "has_free_trial": false,
       "monthly_price_num": 0.0,
-      "source_file": "norton-360-security-and-vpn-1278474169.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/norton-360-security-and-vpn-1278474169.md"
+      "source_file": "norton-360-mobile-security-vpn-1278474169.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/norton-360-mobile-security-vpn-1278474169.md"
     },
     {
       "app_name": "Pimsleur | Language Learning",
@@ -1379,7 +1379,7 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/18birdies-golf-gps-tracker-892700751.md"
     },
     {
-      "app_name": "MacroFactor - Macro Tracker",
+      "app_name": "MacroFactor: Macro Tracker",
       "app_id": 1553503471,
       "developer": "Stronger By Science Technologies LLC",
       "category": "Health & Fitness",
@@ -1411,7 +1411,7 @@
       ],
       "screenshots_count": 0,
       "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/MacroFactor---Macro-Tracker-us?id=211&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "app_detail_url": "https://www.paywallpro.app/apps/MacroFactor:-Macro-Tracker-us?id=211&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
       "has_free_trial": false,
       "monthly_price_num": 11.99,
       "source_file": "macrofactor-macro-tracker-1553503471.md",
@@ -56860,6 +56860,1083 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/easy-stats-for-basketball-561687907.md"
     },
     {
+      "app_name": "DramaShorts: Watch TV & Shows",
+      "app_id": 6478970137,
+      "developer": "Brailion Ventures Limited",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week",
+      "mrr": "$2.45K",
+      "mrr_num": 0.00245,
+      "rating": 4.37,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$19.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/DramaShorts:-Watch-TV-&-Shows-us?id=26966&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "dramashorts-watch-tv-and-shows-6478970137.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/dramashorts-watch-tv-and-shows-6478970137.md"
+    },
+    {
+      "app_name": "DC UNIVERSE INFINITE",
+      "app_id": 1329018000,
+      "developer": "Warner Bros.",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across month, year",
+      "mrr": "$2.44K",
+      "mrr_num": 0.00244,
+      "rating": 4.68,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$7.99/$12.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$74.99/$119.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/DC-UNIVERSE-INFINITE-us?id=44439&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 7.99,
+      "source_file": "dc-universe-infinite-1329018000.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/dc-universe-infinite-1329018000.md"
+    },
+    {
+      "app_name": "Pencil Calendar: Daily Planner",
+      "app_id": 6444716760,
+      "developer": "Simpledio, LLC",
+      "category": "Productivity",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week, month, year",
+      "mrr": "$2.44K",
+      "mrr_num": 0.00244,
+      "rating": 4.5,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$1.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$5.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$14.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Pencil-Calendar:-Daily-Planner-us?id=1958061&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 5.99,
+      "source_file": "pencil-calendar-daily-planner-6444716760.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/pencil-calendar-daily-planner-6444716760.md"
+    },
+    {
+      "app_name": "Relive: Hike & Ride Memories",
+      "app_id": 1201703657,
+      "developer": "Relive B.V.",
+      "category": "Health & Fitness",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across month, year",
+      "mrr": "$2.44K",
+      "mrr_num": 0.00244,
+      "rating": 4.84,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$6.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$38.99",
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Relive:-Hike-&-Ride-Memories-us?id=573048&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 6.99,
+      "source_file": "relive-hike-and-ride-memories-1201703657.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/relive-hike-and-ride-memories-1201703657.md"
+    },
+    {
+      "app_name": "XME LOOPS",
+      "app_id": 1223241229,
+      "developer": "XME Inc.",
+      "category": "Music",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month",
+      "mrr": "$2.44K",
+      "mrr_num": 0.00244,
+      "rating": 4.89,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$9.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/XME-LOOPS-us?id=1974366&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 9.99,
+      "source_file": "xme-loops-1223241229.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/xme-loops-1223241229.md"
+    },
+    {
+      "app_name": "PAW Patrol Rescue World",
+      "app_id": 1551375407,
+      "developer": "Budge Studios",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.41K",
+      "mrr_num": 0.00241,
+      "rating": 4.25,
+      "versions_count": 3,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$71.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/PAW-Patrol-Rescue-World-us?id=493&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 14.99,
+      "source_file": "paw-patrol-rescue-world-1551375407.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/paw-patrol-rescue-world-1551375407.md"
+    },
+    {
+      "app_name": "RV Parky - Parks & Campgrounds",
+      "app_id": 695969271,
+      "developer": "RA Outdoors, LLC, d/b/a Aspira",
+      "category": "Travel",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.41K",
+      "mrr_num": 0.00241,
+      "rating": 3.93,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$4.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$19.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/RV-Parky---Parks-&-Campgrounds-us?id=1950564&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 4.99,
+      "source_file": "rv-parky-parks-and-campgrounds-695969271.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/rv-parky-parks-and-campgrounds-695969271.md"
+    },
+    {
+      "app_name": "AI Chat 6.0: Genius",
+      "app_id": 1665764663,
+      "developer": "Torqued Studios LLC",
+      "category": "Utilities",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.38K",
+      "mrr_num": 0.00238,
+      "rating": 4.65,
+      "versions_count": 3,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$89.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AI-Chat-6.0:-Genius-us?id=44441&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 14.99,
+      "source_file": "ai-chat-6-0-genius-1665764663.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/ai-chat-6-0-genius-1665764663.md"
+    },
+    {
+      "app_name": "Haaretz - Israel News",
+      "app_id": 504537897,
+      "developer": "Haaretz Daily Newspaper Ltd",
+      "category": "News",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.38K",
+      "mrr_num": 0.00238,
+      "rating": 4.13,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$15.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$149"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Haaretz---Israel-News-us?id=1951433&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 15.99,
+      "source_file": "haaretz-israel-news-504537897.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/haaretz-israel-news-504537897.md"
+    },
+    {
+      "app_name": "AI Photo Animator & Creator",
+      "app_id": 6751409564,
+      "developer": "WEBCLIMB SEO LTD",
+      "category": "Photo & Video",
+      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall",
+      "pricing_model": "1 offer set across week, year",
+      "mrr": "$2.37K",
+      "mrr_num": 0.00237,
+      "rating": 4.26,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$7.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AI-Photo-Animator-&-Creator-us?id=2382535&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "ai-photo-animator-and-creator-6751409564.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/ai-photo-animator-and-creator-6751409564.md"
+    },
+    {
+      "app_name": "Billdu: Invoice Estimate Maker",
+      "app_id": 527885754,
+      "developer": "BILLDU LTD",
+      "category": "Business",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.37K",
+      "mrr_num": 0.00237,
+      "rating": 4.82,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99/$7.99/$27.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$59.99/$119.99/$239.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Billdu:-Invoice-Estimate-Maker-us?id=21829&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 14.99,
+      "source_file": "billdu-invoice-estimate-maker-527885754.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/billdu-invoice-estimate-maker-527885754.md"
+    },
+    {
+      "app_name": "Groupsy by Photobucket",
+      "app_id": 314439840,
+      "developer": "Photobucket.com",
+      "category": "Photo & Video",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.36K",
+      "mrr_num": 0.00236,
+      "rating": 4.6,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$5/$8/$13"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$50/$80/$140"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Groupsy-by-Photobucket-us?id=1955257&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 5.0,
+      "source_file": "groupsy-by-photobucket-314439840.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/groupsy-by-photobucket-314439840.md"
+    },
+    {
+      "app_name": "AirNav Radar – Flight Tracker",
+      "app_id": 1382868950,
+      "developer": "AirNav Systems",
+      "category": "Travel",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.7,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$4.49/$54.99/$2.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$29.99/$599.99/$15.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AirNav-Radar-%E2%80%93-Flight-Tracker-us?id=1950613&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 4.49,
+      "source_file": "airnav-radar-flight-tracker-1382868950.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/airnav-radar-flight-tracker-1382868950.md"
+    },
+    {
+      "app_name": "Daily Devotional For Women App",
+      "app_id": 1097349139,
+      "developer": "Novix Technology Inc.",
+      "category": "Reference",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across month, year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.95,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$7.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$49.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Daily-Devotional-For-Women-App-us?id=1953104&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 7.99,
+      "source_file": "daily-devotional-for-women-app-1097349139.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/daily-devotional-for-women-app-1097349139.md"
+    },
+    {
+      "app_name": "Facemoji AI Emoji Keyboard",
+      "app_id": 1103138272,
+      "developer": "NEXILEAP PRIVATE LIMITED",
+      "category": "Utilities",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across week, month",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.71,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$4.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$12.99",
+            "$14.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Facemoji-AI-Emoji-Keyboard-us?id=713&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 12.99,
+      "source_file": "facemoji-ai-emoji-keyboard-1103138272.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/facemoji-ai-emoji-keyboard-1103138272.md"
+    },
+    {
+      "app_name": "Magic Life-Face Swap&Effects",
+      "app_id": 1603392104,
+      "developer": "Vostox Global",
+      "category": "Entertainment",
+      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall",
+      "pricing_model": "3 offer sets across week, month, year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.3,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$6.99",
+            "$4.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$14.99",
+            "$12.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$59.99",
+            "$49.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Magic-Life-Face-Swap&Effects-us?id=7666&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 14.99,
+      "source_file": "magic-life-face-swap-and-effects-1603392104.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/magic-life-face-swap-and-effects-1603392104.md"
+    },
+    {
+      "app_name": "Nerva: Gut-Brain Program",
+      "app_id": 1467398796,
+      "developer": "Mindset Health Pty Ltd",
+      "category": "Health & Fitness",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.68,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "year",
+          "prices": [
+            "$199"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Nerva:-Gut-Brain-Program-us?id=20878&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "nerva-gut-brain-program-1467398796.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/nerva-gut-brain-program-1467398796.md"
+    },
+    {
+      "app_name": "NOAA Marine Weather & Forecast",
+      "app_id": 1246091778,
+      "developer": "ZipoApps",
+      "category": "Weather",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.55,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$8.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/NOAA-Marine-Weather-&-Forecast-us?id=1952502&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "noaa-marine-weather-and-forecast-1246091778.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/noaa-marine-weather-and-forecast-1246091778.md"
+    },
+    {
+      "app_name": "OpenSnow",
+      "app_id": 780890907,
+      "developer": "Cloudnine Weather, Inc.",
+      "category": "Weather",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.7,
+      "versions_count": 3,
+      "offers": [
+        {
+          "period": "year",
+          "prices": [
+            "$49.99/$99.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/OpenSnow-us?id=1052277&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "opensnow-780890907.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/opensnow-780890907.md"
+    },
+    {
+      "app_name": "Zero: Fasting & Food Tracker",
+      "app_id": 1168348542,
+      "developer": "Zero Longevity Science, Inc.",
+      "category": "Health & Fitness",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across month, year",
+      "mrr": "$2.35K",
+      "mrr_num": 0.00235,
+      "rating": 4.82,
+      "versions_count": 4,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$9.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$69.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Zero:-Fasting-&-Food-Tracker-us?id=315&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 9.99,
+      "source_file": "zero-fasting-and-food-tracker-1168348542.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/zero-fasting-and-food-tracker-1168348542.md"
+    },
+    {
+      "app_name": "JoyRead – Novels & Dramas",
+      "app_id": 1551079603,
+      "developer": "UREAD GLOBAL PTE. LTD.",
+      "category": "Books",
+      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.34K",
+      "mrr_num": 0.00234,
+      "rating": 4.6,
+      "versions_count": 6,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$49.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$189.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/JoyRead-%E2%80%93-Novels-&-Dramas-us?id=670&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 49.99,
+      "source_file": "joyread-novels-and-dramas-1551079603.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/joyread-novels-and-dramas-1551079603.md"
+    },
+    {
+      "app_name": "ViVi Keyboard: Theme & Chatbot",
+      "app_id": 1614398935,
+      "developer": "Metaverse Technology LTD",
+      "category": "Productivity",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week",
+      "mrr": "$2.34K",
+      "mrr_num": 0.00234,
+      "rating": 4.27,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$6.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/ViVi-Keyboard:-Theme-&-Chatbot-us?id=1952104&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "vivi-keyboard-theme-and-chatbot-1614398935.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/vivi-keyboard-theme-and-chatbot-1614398935.md"
+    },
+    {
+      "app_name": "Literie",
+      "app_id": 6450409461,
+      "developer": "LITERIE PTE. LTD.",
+      "category": "Books",
+      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall",
+      "pricing_model": "1 offer set across month",
+      "mrr": "$2.33K",
+      "mrr_num": 0.00233,
+      "rating": 4.14,
+      "versions_count": 3,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$19.99/$29.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Literie-us?id=649&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 19.99,
+      "source_file": "literie-6450409461.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/literie-6450409461.md"
+    },
+    {
+      "app_name": "Remote for RokuTV, Smart TV",
+      "app_id": 6456797662,
+      "developer": "InnoCore Limited",
+      "category": "Utilities",
+      "paywall_type": "No Free Trial - Soft Paywall, Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across week, year, one-time purchase",
+      "mrr": "$2.33K",
+      "mrr_num": 0.00233,
+      "rating": 1.84,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$6.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$39.99"
+          ]
+        },
+        {
+          "period": "one-time purchase",
+          "prices": [
+            "$29.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Remote-for-RokuTV%2C-Smart-TV-us?id=1238376&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "remote-for-rokutv-smart-tv-6456797662.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/remote-for-rokutv-smart-tv-6456797662.md"
+    },
+    {
+      "app_name": "RoadWarrior Route Planner",
+      "app_id": 959621658,
+      "developer": "MapQuest Holdings LLC",
+      "category": "Navigation",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.33K",
+      "mrr_num": 0.00233,
+      "rating": 4.63,
+      "versions_count": 2,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$99.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/RoadWarrior-Route-Planner-us?id=800&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 14.99,
+      "source_file": "roadwarrior-route-planner-959621658.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/roadwarrior-route-planner-959621658.md"
+    },
+    {
+      "app_name": "Baby Piano for Kids & Toddlers",
+      "app_id": 1021191431,
+      "developer": "Bimi Boo Kids Learning Games for Toddlers FZ LLC",
+      "category": "Education",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across one-time purchase",
+      "mrr": "$2.32K",
+      "mrr_num": 0.00232,
+      "rating": 4.09,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "one-time purchase",
+          "prices": [
+            "$6.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Baby-Piano-for-Kids-&-Toddlers-us?id=1955808&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "baby-piano-for-kids-and-toddlers-1021191431.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/baby-piano-for-kids-and-toddlers-1021191431.md"
+    },
+    {
+      "app_name": "LunaMate: AI Fanstasy Roleplay",
+      "app_id": 6752447843,
+      "developer": "LunaMate Co.,Ltd.",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall",
+      "pricing_model": "1 offer set across week, year, one-time purchase",
+      "mrr": "$2.32K",
+      "mrr_num": 0.00232,
+      "rating": 4.49,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$29.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$69.99"
+          ]
+        },
+        {
+          "period": "one-time purchase",
+          "prices": [
+            "$79.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/LunaMate:-AI-Fanstasy-Roleplay-us?id=2568219&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "lunamate-ai-fanstasy-roleplay-6752447843.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/lunamate-ai-fanstasy-roleplay-6752447843.md"
+    },
+    {
+      "app_name": "Blush: AI Dating Simulator",
+      "app_id": 1641301004,
+      "developer": "Endura LLC",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.31K",
+      "mrr_num": 0.00231,
+      "rating": 4.37,
+      "versions_count": 3,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$69.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Blush:-AI-Dating-Simulator-us?id=7675&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 19.99,
+      "source_file": "blush-ai-dating-simulator-1641301004.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/blush-ai-dating-simulator-1641301004.md"
+    },
+    {
+      "app_name": "Piano app by Yokee",
+      "app_id": 890740165,
+      "developer": "Yokee Music",
+      "category": "Music",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across week, month, year",
+      "mrr": "$2.30K",
+      "mrr_num": 0.0023,
+      "rating": 4.72,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$7.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$19.99/$14.99",
+            "$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$99.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Piano-app-by-Yokee-us?id=1950546&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 19.99,
+      "source_file": "piano-app-by-yokee-890740165.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/piano-app-by-yokee-890740165.md"
+    },
+    {
+      "app_name": "AI Art Generator & Logo - Hexa",
+      "app_id": 6738582006,
+      "developer": "Superapp Labs",
+      "category": "Graphics & Design",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week, year",
+      "mrr": "$2.27K",
+      "mrr_num": 0.00227,
+      "rating": 4.36,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$7.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AI-Art-Generator-&-Logo---Hexa-us?id=1952329&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "ai-art-generator-and-logo-hexa-6738582006.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/ai-art-generator-and-logo-hexa-6738582006.md"
+    },
+    {
+      "app_name": "St. Louis Post-Dispatch",
+      "app_id": 398032168,
+      "developer": "St. Louis Post-Dispatch",
+      "category": "News",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.27K",
+      "mrr_num": 0.00227,
+      "rating": 3.83,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$25.99/$38.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$249.99/$309.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/St.-Louis-Post-Dispatch-us?id=1951941&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 25.99,
+      "source_file": "st-louis-post-dispatch-398032168.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/st-louis-post-dispatch-398032168.md"
+    },
+    {
+      "app_name": "Creati: Gen AI Content Creator",
+      "app_id": 6478513085,
+      "developer": "IMGCreator Limited",
+      "category": "Graphics & Design",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across week, year",
+      "mrr": "$2.26K",
+      "mrr_num": 0.00226,
+      "rating": 4.52,
+      "versions_count": 4,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$8.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Creati:-Gen-AI-Content-Creator-us?id=1002549&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "creati-gen-ai-content-creator-6478513085.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/creati-gen-ai-content-creator-6478513085.md"
+    },
+    {
+      "app_name": "MadFit: Home Fitness Workouts",
+      "app_id": 1577283718,
+      "developer": "Maddie Lymburner Wholesome Influence Inc.",
+      "category": "Health & Fitness",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.26K",
+      "mrr_num": 0.00226,
+      "rating": 4.74,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$99.99/$119.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/MadFit:-Home-Fitness-Workouts-us?id=42547&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 19.99,
+      "source_file": "madfit-home-fitness-workouts-1577283718.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/madfit-home-fitness-workouts-1577283718.md"
+    },
+    {
       "app_name": "Muscle Monster Workout Planner",
       "app_id": 6471547318,
       "developer": "TechPioneers Limited",
@@ -56899,6 +57976,587 @@
       "monthly_price_num": 19.99,
       "source_file": "muscle-monster-workout-planner-6471547318.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/muscle-monster-workout-planner-6471547318.md"
+    },
+    {
+      "app_name": "Techne Futbol: Soccer Training",
+      "app_id": 1298569303,
+      "developer": "Techne Futbol LLC",
+      "category": "Sports",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.26K",
+      "mrr_num": 0.00226,
+      "rating": 4.75,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$37.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$279.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Techne-Futbol:-Soccer-Training-us?id=1949553&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 37.99,
+      "source_file": "techne-futbol-soccer-training-1298569303.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/techne-futbol-soccer-training-1298569303.md"
+    },
+    {
+      "app_name": "Wink: Video Enhancer & Editor",
+      "app_id": 1594288016,
+      "developer": "Meitu Technology Co., Ltd.",
+      "category": "Photo & Video",
+      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall, Currency Paywall",
+      "pricing_model": "3 offer sets across week, month, year",
+      "mrr": "$2.26K",
+      "mrr_num": 0.00226,
+      "rating": 4.7,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$7.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$5",
+            "$12.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$59.99",
+            "$59.99/$47.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Wink:-Video-Enhancer-&-Editor-us?id=1951459&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 5.0,
+      "source_file": "wink-video-enhancer-and-editor-1594288016.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/wink-video-enhancer-and-editor-1594288016.md"
+    },
+    {
+      "app_name": "Novelink",
+      "app_id": 1604293840,
+      "developer": "Multibook International Publishing Group Limited",
+      "category": "Books",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week, year",
+      "mrr": "$2.25K",
+      "mrr_num": 0.00225,
+      "rating": 4.42,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$14.99/$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$99.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Novelink-us?id=1952298&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "novelink-1604293840.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/novelink-1604293840.md"
+    },
+    {
+      "app_name": "AnyList: Grocery Shopping List",
+      "app_id": 522167641,
+      "developer": "Purple Cover, Inc.",
+      "category": "Productivity",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across year",
+      "mrr": "$2.24K",
+      "mrr_num": 0.00224,
+      "rating": 4.86,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "year",
+          "prices": [
+            "$9.99/$14.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AnyList:-Grocery-Shopping-List-us?id=2002220&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "anylist-grocery-shopping-list-522167641.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/anylist-grocery-shopping-list-522167641.md"
+    },
+    {
+      "app_name": "Pinkfong Shapes & Colors",
+      "app_id": 1203201644,
+      "developer": "The Pinkfong Company, Inc.",
+      "category": "Education",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year, one-time purchase",
+      "mrr": "$2.24K",
+      "mrr_num": 0.00224,
+      "rating": 4.23,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$8.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$59.99"
+          ]
+        },
+        {
+          "period": "one-time purchase",
+          "prices": [
+            "$13.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Pinkfong-Shapes-&-Colors-us?id=1952158&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 8.99,
+      "source_file": "pinkfong-shapes-and-colors-1203201644.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/pinkfong-shapes-and-colors-1203201644.md"
+    },
+    {
+      "app_name": "TeachMe Anatomy: 3D Human Body",
+      "app_id": 1047116087,
+      "developer": "TeachMeSeries Limited",
+      "category": "Medical",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year, quarter",
+      "mrr": "$2.24K",
+      "mrr_num": 0.00224,
+      "rating": 4.8,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$39.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$109.99"
+          ]
+        },
+        {
+          "period": "quarter",
+          "prices": [
+            "$49.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/TeachMe-Anatomy:-3D-Human-Body-us?id=1953689&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 39.99,
+      "source_file": "teachme-anatomy-3d-human-body-1047116087.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/teachme-anatomy-3d-human-body-1047116087.md"
+    },
+    {
+      "app_name": "Koala Novel-Daily Web Stories",
+      "app_id": 6469987207,
+      "developer": "SONAR BIDCO LIMITED",
+      "category": "Utilities",
+      "paywall_type": "Currency Paywall",
+      "pricing_model": "Not available in preview",
+      "mrr": "$2.23K",
+      "mrr_num": 0.00223,
+      "rating": 4.25,
+      "versions_count": 1,
+      "offers": [],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Koala-Novel-Daily-Web-Stories-us?id=2468038&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "koala-novel-daily-web-stories-6469987207.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/koala-novel-daily-web-stories-6469987207.md"
+    },
+    {
+      "app_name": "Brainbuddy: Quit PMO",
+      "app_id": 726780077,
+      "developer": "AppStudio Australia Pty Ltd",
+      "category": "Health & Fitness",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month",
+      "mrr": "$2.22K",
+      "mrr_num": 0.00222,
+      "rating": 4.68,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$12.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Brainbuddy:-Quit-PMO-us?id=2987&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 12.99,
+      "source_file": "brainbuddy-quit-pmo-726780077.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/brainbuddy-quit-pmo-726780077.md"
+    },
+    {
+      "app_name": "Kindroid: Your Personal AI",
+      "app_id": 6451038161,
+      "developer": "Beautifully Incorporated",
+      "category": "Entertainment",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year, quarter",
+      "mrr": "$2.22K",
+      "mrr_num": 0.00222,
+      "rating": 4.74,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$149.99"
+          ]
+        },
+        {
+          "period": "quarter",
+          "prices": [
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Kindroid:-Your-Personal-AI-us?id=1950739&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 14.99,
+      "source_file": "kindroid-your-personal-ai-6451038161.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/kindroid-your-personal-ai-6451038161.md"
+    },
+    {
+      "app_name": "AI Music - Generator",
+      "app_id": 6504490347,
+      "developer": "Video Bakery Ltd.",
+      "category": "Music",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week, month, year",
+      "mrr": "$2.20K",
+      "mrr_num": 0.0022,
+      "rating": 4.53,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$9.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$39.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/AI-Music---Generator-us?id=1950504&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 19.99,
+      "source_file": "ai-music-generator-6504490347.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/ai-music-generator-6504490347.md"
+    },
+    {
+      "app_name": "ArrangeUs",
+      "app_id": 1502182540,
+      "developer": "Andriy Stefanchuk",
+      "category": "Productivity",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 4.84,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$2.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$23.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/ArrangeUs-us?id=1958069&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 2.99,
+      "source_file": "arrangeus-1502182540.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/arrangeus-1502182540.md"
+    },
+    {
+      "app_name": "Dress up Games for Little Girl",
+      "app_id": 1643124562,
+      "developer": "JMH Developers OU",
+      "category": "Education",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across week, month, year",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 3.95,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$9.99"
+          ]
+        },
+        {
+          "period": "month",
+          "prices": [
+            "$19.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$99.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Dress-up-Games-for-Little-Girl-us?id=1955783&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 19.99,
+      "source_file": "dress-up-games-for-little-girl-1643124562.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/dress-up-games-for-little-girl-1643124562.md"
+    },
+    {
+      "app_name": "Famefy: AI Live Stream & Fans",
+      "app_id": 6449603689,
+      "developer": "Wavera Dijital Hizmetler A.S.",
+      "category": "Entertainment",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week, year",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 4.65,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$6.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$49.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Famefy:-AI-Live-Stream-&-Fans-us?id=892&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "famefy-ai-live-stream-and-fans-6449603689.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/famefy-ai-live-stream-and-fans-6449603689.md"
+    },
+    {
+      "app_name": "Funimate Video & Motion Editor",
+      "app_id": 844570015,
+      "developer": "Pixery Bilgi Teknolojileri",
+      "category": "Photo & Video",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across week",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 4.68,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "week",
+          "prices": [
+            "$4.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Funimate-Video-&-Motion-Editor-us?id=1951914&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 0.0,
+      "source_file": "funimate-video-and-motion-editor-844570015.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/funimate-video-and-motion-editor-844570015.md"
+    },
+    {
+      "app_name": "Learn French – Studycat",
+      "app_id": 870598631,
+      "developer": "Studycat Limited",
+      "category": "Education",
+      "paywall_type": "Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across month, year",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 4.49,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$14.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$59.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/Learn-French-%E2%80%93-Studycat-us?id=1952160&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": true,
+      "monthly_price_num": 14.99,
+      "source_file": "learn-french-studycat-870598631.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/learn-french-studycat-870598631.md"
+    },
+    {
+      "app_name": "New York Subway MTA Map NYC",
+      "app_id": 369691844,
+      "developer": "Mapway Inc.",
+      "category": "Navigation",
+      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall",
+      "pricing_model": "2 offer sets across month, year, one-time purchase",
+      "mrr": "$2.18K",
+      "mrr_num": 0.00218,
+      "rating": 4.6,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "month",
+          "prices": [
+            "$3.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$9.99",
+            "$9.99/$7.99"
+          ]
+        },
+        {
+          "period": "one-time purchase",
+          "prices": [
+            "$25.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/New-York-Subway-MTA-Map-NYC-us?id=1950871&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 3.99,
+      "source_file": "new-york-subway-mta-map-nyc-369691844.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/new-york-subway-mta-map-nyc-369691844.md"
+    },
+    {
+      "app_name": "2RedBeans两颗红豆 Asian dating app",
+      "app_id": 837590707,
+      "developer": "2RedBeans.com",
+      "category": "Social Networking",
+      "paywall_type": "No Free Trial - Soft Paywall",
+      "pricing_model": "1 offer set across half year, year, quarter",
+      "mrr": "$2.17K",
+      "mrr_num": 0.00217,
+      "rating": 4.56,
+      "versions_count": 1,
+      "offers": [
+        {
+          "period": "half year",
+          "prices": [
+            "$149.99"
+          ]
+        },
+        {
+          "period": "year",
+          "prices": [
+            "$239.99"
+          ]
+        },
+        {
+          "period": "quarter",
+          "prices": [
+            "$119.99"
+          ]
+        }
+      ],
+      "screenshots_count": 0,
+      "onboarding_flows_count": 0,
+      "app_detail_url": "https://www.paywallpro.app/apps/2RedBeans%E4%B8%A4%E9%A2%97%E7%BA%A2%E8%B1%86-Asian-dating-app-us?id=2057006&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
+      "has_free_trial": false,
+      "monthly_price_num": 0.0,
+      "source_file": "2redbeans-asian-dating-app-837590707.md",
+      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/2redbeans-asian-dating-app-837590707.md"
     },
     {
       "app_name": "Replika - AI Friend",
