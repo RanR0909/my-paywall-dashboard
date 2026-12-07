@@ -1,6 +1,6 @@
 {
-  "current_date": "2026-11-30",
-  "previous_date": "2026-11-23",
+  "current_date": "2026-12-07",
+  "previous_date": "2026-11-30",
   "summary": {
     "added": 50,
     "removed": 0,
@@ -9,404 +9,404 @@
   },
   "added_apps": [
     {
-      "app_name": "DramaShorts: Watch TV & Shows",
-      "app_id": 6478970137,
-      "category": "Entertainment",
-      "mrr_num": 0.00245,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "XME LOOPS",
-      "app_id": 1223241229,
-      "category": "Music",
-      "mrr_num": 0.00244,
-      "monthly_price_num": 9.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "DC UNIVERSE INFINITE",
-      "app_id": 1329018000,
-      "category": "Entertainment",
-      "mrr_num": 0.00244,
+      "app_name": "Pinna: Audio stories for kids",
+      "app_id": 1218953380,
+      "category": "Education",
+      "mrr_num": 0.00217,
       "monthly_price_num": 7.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Pencil Calendar: Daily Planner",
-      "app_id": 6444716760,
-      "category": "Productivity",
-      "mrr_num": 0.00244,
-      "monthly_price_num": 5.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Relive: Hike & Ride Memories",
-      "app_id": 1201703657,
-      "category": "Health & Fitness",
-      "mrr_num": 0.00244,
-      "monthly_price_num": 6.99,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "PAW Patrol Rescue World",
-      "app_id": 1551375407,
-      "category": "Entertainment",
-      "mrr_num": 0.00241,
-      "monthly_price_num": 14.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "RV Parky - Parks & Campgrounds",
-      "app_id": 695969271,
-      "category": "Travel",
-      "mrr_num": 0.00241,
-      "monthly_price_num": 4.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Haaretz - Israel News",
-      "app_id": 504537897,
-      "category": "News",
-      "mrr_num": 0.00238,
-      "monthly_price_num": 15.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AI Chat 6.0: Genius",
-      "app_id": 1665764663,
+      "app_name": "TV Remote for Roku ·",
+      "app_id": 6471626032,
       "category": "Utilities",
-      "mrr_num": 0.00238,
-      "monthly_price_num": 14.99,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AI Photo Animator & Creator",
-      "app_id": 6751409564,
-      "category": "Photo & Video",
-      "mrr_num": 0.00237,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall"
-    },
-    {
-      "app_name": "Billdu: Invoice Estimate Maker",
-      "app_id": 527885754,
-      "category": "Business",
-      "mrr_num": 0.00237,
-      "monthly_price_num": 14.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Groupsy by Photobucket",
-      "app_id": 314439840,
-      "category": "Photo & Video",
-      "mrr_num": 0.00236,
-      "monthly_price_num": 5.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "NOAA Marine Weather & Forecast",
-      "app_id": 1246091778,
-      "category": "Weather",
-      "mrr_num": 0.00235,
+      "mrr_num": 0.00217,
       "monthly_price_num": 0.0,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Nerva: Gut-Brain Program",
-      "app_id": 1467398796,
-      "category": "Health & Fitness",
-      "mrr_num": 0.00235,
-      "monthly_price_num": 0.0,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Daily Devotional For Women App",
-      "app_id": 1097349139,
+      "app_name": "Orthodox Bible",
+      "app_id": 6446212792,
       "category": "Reference",
-      "mrr_num": 0.00235,
+      "mrr_num": 0.00217,
+      "monthly_price_num": 3.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Planner Pro - Daily Planner",
+      "app_id": 571588936,
+      "category": "Productivity",
+      "mrr_num": 0.00216,
+      "monthly_price_num": 3.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Novelmark-Romance Books",
+      "app_id": 6670785064,
+      "category": "Books",
+      "mrr_num": 0.00215,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Calculator Air: AI Math Solver",
+      "app_id": 1173365557,
+      "category": "Utilities",
+      "mrr_num": 0.00215,
+      "monthly_price_num": 19.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Photo to PDF Convert Scanner +",
+      "app_id": 1495971405,
+      "category": "Business",
+      "mrr_num": 0.00215,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Hard Paywall"
+    },
+    {
+      "app_name": "Diamond Painting: Antistress",
+      "app_id": 6745960433,
+      "category": "Lifestyle",
+      "mrr_num": 0.00215,
+      "monthly_price_num": 14.99,
+      "paywall_type": "Currency Paywall, No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "BlackVue",
+      "app_id": 1049209637,
+      "category": "Lifestyle",
+      "mrr_num": 0.00214,
       "monthly_price_num": 7.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "OpenSnow",
-      "app_id": 780890907,
-      "category": "Weather",
-      "mrr_num": 0.00235,
+      "app_name": "Litstick - Best Stickers App",
+      "app_id": 1472619338,
+      "category": "Social Networking",
+      "mrr_num": 0.00212,
       "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AirNav Radar – Flight Tracker",
-      "app_id": 1382868950,
-      "category": "Travel",
-      "mrr_num": 0.00235,
-      "monthly_price_num": 4.49,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Facemoji AI Emoji Keyboard",
-      "app_id": 1103138272,
-      "category": "Utilities",
-      "mrr_num": 0.00235,
-      "monthly_price_num": 12.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Magic Life-Face Swap&Effects",
-      "app_id": 1603392104,
-      "category": "Entertainment",
-      "mrr_num": 0.00235,
-      "monthly_price_num": 14.99,
-      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Zero: Fasting & Food Tracker",
-      "app_id": 1168348542,
-      "category": "Health & Fitness",
-      "mrr_num": 0.00235,
+      "app_name": "AI Logo Maker: Graphic Design",
+      "app_id": 1143390028,
+      "category": "Graphics & Design",
+      "mrr_num": 0.00212,
       "monthly_price_num": 9.99,
+      "paywall_type": "Free Trial - Hard Paywall"
+    },
+    {
+      "app_name": "News-O-Matic: Reading for Kids",
+      "app_id": 578023255,
+      "category": "Education",
+      "mrr_num": 0.00211,
+      "monthly_price_num": 3.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "JoyRead – Novels & Dramas",
-      "app_id": 1551079603,
-      "category": "Books",
-      "mrr_num": 0.00234,
-      "monthly_price_num": 49.99,
-      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall"
-    },
-    {
-      "app_name": "ViVi Keyboard: Theme & Chatbot",
-      "app_id": 1614398935,
-      "category": "Productivity",
-      "mrr_num": 0.00234,
-      "monthly_price_num": 0.0,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "RoadWarrior Route Planner",
-      "app_id": 959621658,
-      "category": "Navigation",
-      "mrr_num": 0.00233,
+      "app_name": "Sole Retriever - Sneakers",
+      "app_id": 1553374770,
+      "category": "Shopping",
+      "mrr_num": 0.0021,
       "monthly_price_num": 14.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Remote for RokuTV, Smart TV",
-      "app_id": 6456797662,
+      "app_name": "Emoji Maker: Sticker & Meme",
+      "app_id": 6745732077,
       "category": "Utilities",
-      "mrr_num": 0.00233,
+      "mrr_num": 0.0021,
+      "monthly_price_num": 39.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Jump AI: Jump Higher, Faster",
+      "app_id": 6748652914,
+      "category": "Sports",
+      "mrr_num": 0.0021,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Hard Paywall"
+    },
+    {
+      "app_name": "TNT MINE PACKS",
+      "app_id": 6751052612,
+      "category": "Entertainment",
+      "mrr_num": 0.00209,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "GoPhoto:AI Photo & Video Maker",
+      "app_id": 6479585500,
+      "category": "Photo & Video",
+      "mrr_num": 0.00209,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Barnyard Games For Kids",
+      "app_id": 498685080,
+      "category": "Education",
+      "mrr_num": 0.00208,
+      "monthly_price_num": 8.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Data Transfer - MobileTrans",
+      "app_id": 1545867834,
+      "category": "Utilities",
+      "mrr_num": 0.00208,
+      "monthly_price_num": 9.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Light: Chair Yoga Plan",
+      "app_id": 1635707277,
+      "category": "Health & Fitness",
+      "mrr_num": 0.00207,
       "monthly_price_num": 0.0,
       "paywall_type": "No Free Trial - Soft Paywall, Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Literie",
-      "app_id": 6450409461,
-      "category": "Books",
-      "mrr_num": 0.00233,
-      "monthly_price_num": 19.99,
-      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall"
-    },
-    {
-      "app_name": "Baby Piano for Kids & Toddlers",
-      "app_id": 1021191431,
-      "category": "Education",
-      "mrr_num": 0.00232,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "LunaMate: AI Fanstasy Roleplay",
-      "app_id": 6752447843,
-      "category": "Entertainment",
-      "mrr_num": 0.00232,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall"
-    },
-    {
-      "app_name": "Blush: AI Dating Simulator",
-      "app_id": 1641301004,
-      "category": "Entertainment",
-      "mrr_num": 0.00231,
-      "monthly_price_num": 19.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Piano app by Yokee",
-      "app_id": 890740165,
-      "category": "Music",
-      "mrr_num": 0.0023,
-      "monthly_price_num": 19.99,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "St. Louis Post-Dispatch",
-      "app_id": 398032168,
-      "category": "News",
-      "mrr_num": 0.00227,
-      "monthly_price_num": 25.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AI Art Generator & Logo - Hexa",
-      "app_id": 6738582006,
-      "category": "Graphics & Design",
-      "mrr_num": 0.00227,
-      "monthly_price_num": 0.0,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "MadFit: Home Fitness Workouts",
-      "app_id": 1577283718,
+      "app_name": "stoic. journal & mental health",
+      "app_id": 1312926037,
       "category": "Health & Fitness",
-      "mrr_num": 0.00226,
-      "monthly_price_num": 19.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Wink: Video Enhancer & Editor",
-      "app_id": 1594288016,
-      "category": "Photo & Video",
-      "mrr_num": 0.00226,
-      "monthly_price_num": 5.0,
-      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall, Currency Paywall"
-    },
-    {
-      "app_name": "Creati: Gen AI Content Creator",
-      "app_id": 6478513085,
-      "category": "Graphics & Design",
-      "mrr_num": 0.00226,
+      "mrr_num": 0.00207,
       "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
+      "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Techne Futbol: Soccer Training",
-      "app_id": 1298569303,
-      "category": "Sports",
-      "mrr_num": 0.00226,
-      "monthly_price_num": 37.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Novelink",
-      "app_id": 1604293840,
-      "category": "Books",
-      "mrr_num": 0.00225,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "TeachMe Anatomy: 3D Human Body",
-      "app_id": 1047116087,
-      "category": "Medical",
-      "mrr_num": 0.00224,
-      "monthly_price_num": 39.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AnyList: Grocery Shopping List",
-      "app_id": 522167641,
-      "category": "Productivity",
-      "mrr_num": 0.00224,
-      "monthly_price_num": 0.0,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Pinkfong Shapes & Colors",
-      "app_id": 1203201644,
-      "category": "Education",
-      "mrr_num": 0.00224,
-      "monthly_price_num": 8.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Koala Novel-Daily Web Stories",
-      "app_id": 6469987207,
+      "app_name": "AI Summary - Meeting Notes",
+      "app_id": 6451444706,
       "category": "Utilities",
-      "mrr_num": 0.00223,
-      "monthly_price_num": 0.0,
-      "paywall_type": "Currency Paywall"
-    },
-    {
-      "app_name": "Brainbuddy: Quit PMO",
-      "app_id": 726780077,
-      "category": "Health & Fitness",
-      "mrr_num": 0.00222,
-      "monthly_price_num": 12.99,
+      "mrr_num": 0.00207,
+      "monthly_price_num": 24.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Kindroid: Your Personal AI",
-      "app_id": 6451038161,
-      "category": "Entertainment",
-      "mrr_num": 0.00222,
-      "monthly_price_num": 14.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "AI Music - Generator",
-      "app_id": 6504490347,
-      "category": "Music",
-      "mrr_num": 0.0022,
-      "monthly_price_num": 19.99,
-      "paywall_type": "No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "ArrangeUs",
-      "app_id": 1502182540,
+      "app_name": "Notability: AI Notes & Study",
+      "app_id": 360593530,
       "category": "Productivity",
-      "mrr_num": 0.00218,
+      "mrr_num": 0.00207,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "No Contact Tracker & Move On",
+      "app_id": 6742336248,
+      "category": "Lifestyle",
+      "mrr_num": 0.00206,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "The New York Review of Books",
+      "app_id": 1231571379,
+      "category": "Magazines & Newspapers",
+      "mrr_num": 0.00205,
+      "monthly_price_num": 7.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "ServerLife - Tip Tracker",
+      "app_id": 1098987860,
+      "category": "Finance",
+      "mrr_num": 0.00205,
       "monthly_price_num": 2.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Funimate Video & Motion Editor",
-      "app_id": 844570015,
+      "app_name": "TouchRetouch",
+      "app_id": 373311252,
       "category": "Photo & Video",
-      "mrr_num": 0.00218,
+      "mrr_num": 0.00204,
       "monthly_price_num": 0.0,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "New York Subway MTA Map NYC",
-      "app_id": 369691844,
+      "app_name": "MindPal - Brain Training Games",
+      "app_id": 1457846652,
+      "category": "Education",
+      "mrr_num": 0.00204,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Spartan Forge: Hunt",
+      "app_id": 1562873100,
       "category": "Navigation",
-      "mrr_num": 0.00218,
-      "monthly_price_num": 3.99,
-      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Dress up Games for Little Girl",
-      "app_id": 1643124562,
-      "category": "Education",
-      "mrr_num": 0.00218,
-      "monthly_price_num": 19.99,
+      "mrr_num": 0.00202,
+      "monthly_price_num": 12.99,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "Learn French – Studycat",
-      "app_id": 870598631,
-      "category": "Education",
-      "mrr_num": 0.00218,
-      "monthly_price_num": 14.99,
-      "paywall_type": "Free Trial - Soft Paywall"
-    },
-    {
-      "app_name": "Famefy: AI Live Stream & Fans",
-      "app_id": 6449603689,
+      "app_name": "Movie Night: Film & TV Picker",
+      "app_id": 1554471846,
       "category": "Entertainment",
-      "mrr_num": 0.00218,
+      "mrr_num": 0.00202,
       "monthly_price_num": 0.0,
       "paywall_type": "Free Trial - Soft Paywall"
     },
     {
-      "app_name": "2RedBeans两颗红豆 Asian dating app",
-      "app_id": 837590707,
-      "category": "Social Networking",
-      "mrr_num": 0.00217,
+      "app_name": "Dashlane Password Manager",
+      "app_id": 517914548,
+      "category": "Productivity",
+      "mrr_num": 0.00202,
       "monthly_price_num": 0.0,
       "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Plant Identifier: ChatPlant AI",
+      "app_id": 6463208251,
+      "category": "Education",
+      "mrr_num": 0.00201,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Fantasy Football Hub: FPL Live",
+      "app_id": 1513399239,
+      "category": "Sports",
+      "mrr_num": 0.002,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Smartist: Art Preview on Wall",
+      "app_id": 1505234753,
+      "category": "Photo & Video",
+      "mrr_num": 0.00198,
+      "monthly_price_num": 19.98,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Achat India: Chat & AI Notes",
+      "app_id": 6746786999,
+      "category": "Lifestyle",
+      "mrr_num": 0.00197,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Currency Paywall"
+    },
+    {
+      "app_name": "KOCOWA+: K-Dramas, Movies & TV",
+      "app_id": 1222389576,
+      "category": "Entertainment",
+      "mrr_num": 0.00197,
+      "monthly_price_num": 6.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "iFunny－funny videos，memes，GIFs",
+      "app_id": 429610587,
+      "category": "Entertainment",
+      "mrr_num": 0.00197,
+      "monthly_price_num": 4.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "BeBlessedMe",
+      "app_id": 6480235250,
+      "category": "Reference",
+      "mrr_num": 0.00197,
+      "monthly_price_num": 9.99,
+      "paywall_type": "No Free Trial - Hard Paywall"
+    },
+    {
+      "app_name": "Stop Motion Studio",
+      "app_id": 441651297,
+      "category": "Photo & Video",
+      "mrr_num": 0.00196,
+      "monthly_price_num": 0.0,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Snow-Forecast: Ski Weather",
+      "app_id": 418032026,
+      "category": "Weather",
+      "mrr_num": 0.00195,
+      "monthly_price_num": 5.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "PRO CHARTS - Marine Navigation",
+      "app_id": 451093694,
+      "category": "Navigation",
+      "mrr_num": 0.00195,
+      "monthly_price_num": 2.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Screen Mirroring App: Smart TV",
+      "app_id": 6471257645,
+      "category": "Utilities",
+      "mrr_num": 0.00194,
+      "monthly_price_num": 9.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Curious World: Games for Kids",
+      "app_id": 994556645,
+      "category": "Education",
+      "mrr_num": 0.00194,
+      "monthly_price_num": 7.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "PlaceMaker Route Planner",
+      "app_id": 951375734,
+      "category": "Navigation",
+      "mrr_num": 0.00194,
+      "monthly_price_num": 4.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Symbolab - AI Math Solver App",
+      "app_id": 876942533,
+      "category": "Education",
+      "mrr_num": 0.00193,
+      "monthly_price_num": 9.99,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Fantales",
+      "app_id": 6746925273,
+      "category": "Books",
+      "mrr_num": 0.00192,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Currency Paywall"
+    },
+    {
+      "app_name": "Doodle Goods: Coloring Book",
+      "app_id": 6748796378,
+      "category": "Books",
+      "mrr_num": 0.00192,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "tellonym - ask me anything",
+      "app_id": 1265133033,
+      "category": "Social Networking",
+      "mrr_num": 0.00192,
+      "monthly_price_num": 12.99,
+      "paywall_type": "No Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "AI Interior Design - Interio",
+      "app_id": 6502518332,
+      "category": "Graphics & Design",
+      "mrr_num": 0.00191,
+      "monthly_price_num": 0.0,
+      "paywall_type": "Free Trial - Soft Paywall"
+    },
+    {
+      "app_name": "Widgetable: BFF on Your Screen",
+      "app_id": 1641107226,
+      "category": "Social Networking",
+      "mrr_num": 0.00189,
+      "monthly_price_num": 4.99,
+      "paywall_type": "No Free Trial - Soft Paywall, Currency Paywall"
     }
   ],
   "removed_apps": [],
