@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T21:30:01Z",
-  "count": 1810,
+  "updated_at": "2026-12-15T04:37:52Z",
+  "count": 1796,
   "apps": [
     {
       "app_name": "LEGO® DUPLO® MARVEL",
@@ -1649,39 +1649,6 @@
       "monthly_price_num": 9.99,
       "source_file": "recime-recipes-and-meal-planner-1593779280.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/recime-recipes-and-meal-planner-1593779280.md"
-    },
-    {
-      "app_name": "VSCO: Photo & Video Editor",
-      "app_id": 588013838,
-      "developer": "Visual Supply Company",
-      "category": "Photo & Video",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "2 offer sets across month, year",
-      "mrr": "$378.78K",
-      "mrr_num": 0.37878,
-      "rating": 4.69,
-      "versions_count": 6,
-      "offers": [
-        {
-          "period": "month",
-          "prices": [
-            "$12.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$59.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/VSCO:-Photo-&-Video-Editor-us?id=109&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 12.99,
-      "source_file": "vsco-photo-and-video-editor-588013838.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/vsco-photo-and-video-editor-588013838.md"
     },
     {
       "app_name": "Huckleberry: Baby Tracker",
@@ -10306,39 +10273,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/jobber-field-service-software-1014146758.md"
     },
     {
-      "app_name": "HitMeal－Calorie & Food Tracker",
-      "app_id": 1544461026,
-      "developer": "AIBY",
-      "category": "Health & Fitness",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$69.25K",
-      "mrr_num": 0.06925,
-      "rating": 4.66,
-      "versions_count": 4,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/HitMeal%EF%BC%8DCalorie-&-Food-Tracker-us?id=206&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "hitmeal-calorie-and-food-tracker-1544461026.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/hitmeal-calorie-and-food-tracker-1544461026.md"
-    },
-    {
       "app_name": "Blinq: Digital Business Card",
       "app_id": 1324102258,
       "developer": "Blinq Technologies Pty Ltd",
@@ -15514,39 +15448,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/betternet-vpn-best-vpn-proxy-946659216.md"
     },
     {
-      "app_name": "Fonts Art: Keyboard for iPhone",
-      "app_id": 1480383173,
-      "developer": "AIBY",
-      "category": "Utilities",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$43.38K",
-      "mrr_num": 0.04338,
-      "rating": 4.6,
-      "versions_count": 2,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$5.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$19.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Fonts-Art:-Keyboard-for-iPhone-us?id=450&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "fonts-art-keyboard-for-iphone-1480383173.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/fonts-art-keyboard-for-iphone-1480383173.md"
-    },
-    {
       "app_name": "PhotoApp - AI Photo Enhancer",
       "app_id": 1596089614,
       "developer": "SCALEUP YAZILIM HIZMETLERI",
@@ -17096,39 +16997,6 @@
       "monthly_price_num": 34.99,
       "source_file": "salams-halal-muslim-marriage-965359176.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/salams-halal-muslim-marriage-965359176.md"
-    },
-    {
-      "app_name": "OnSkin: Beauty Product Scanner",
-      "app_id": 1630768985,
-      "developer": "AIBY",
-      "category": "Health & Fitness",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$38.53K",
-      "mrr_num": 0.03853,
-      "rating": 4.69,
-      "versions_count": 2,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$5.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/OnSkin:-Beauty-Product-Scanner-us?id=805&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "onskin-beauty-product-scanner-1630768985.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/onskin-beauty-product-scanner-1630768985.md"
     },
     {
       "app_name": "Linemate: Find Your Next Bet",
@@ -19462,39 +19330,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/iscanner-pdf-document-scanner-1040093707.md"
     },
     {
-      "app_name": "BrainGain - Brain Training",
-      "app_id": 6475691697,
-      "developer": "AIBY",
-      "category": "Education",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$32.04K",
-      "mrr_num": 0.03204,
-      "rating": 4.66,
-      "versions_count": 2,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/BrainGain---Brain-Training-us?id=971240&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "braingain-brain-training-6475691697.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/braingain-brain-training-6475691697.md"
-    },
-    {
       "app_name": "Quiz AI: Homework Helper",
       "app_id": 6479678271,
       "developer": "帅 惠",
@@ -20199,39 +20034,6 @@
       "monthly_price_num": 0.0,
       "source_file": "tor-browser-ornet-onion-vpn-1177964608.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/tor-browser-ornet-onion-vpn-1177964608.md"
-    },
-    {
-      "app_name": "ChatOn AI - Chat Bot Assistant",
-      "app_id": 1661308505,
-      "developer": "AIBY",
-      "category": "Productivity",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$30.25K",
-      "mrr_num": 0.03025,
-      "rating": 4.7,
-      "versions_count": 7,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/ChatOn-AI---Chat-Bot-Assistant-us?id=95&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "chaton-ai-chat-bot-assistant-1661308505.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/chaton-ai-chat-bot-assistant-1661308505.md"
     },
     {
       "app_name": "Aha World: Avatar & Family Fun",
@@ -26520,40 +26322,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/alltrails-hike-bike-and-run-405075943.md"
     },
     {
-      "app_name": "Coin ID: Coin Value Identifier",
-      "app_id": 1665672552,
-      "developer": "AIBY",
-      "category": "Reference",
-      "paywall_type": "No Free Trial - Soft Paywall, Free Trial - Soft Paywall",
-      "pricing_model": "2 offer sets across week, year",
-      "mrr": "$19.56K",
-      "mrr_num": 0.01956,
-      "rating": 4.49,
-      "versions_count": 1,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$19.99",
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Coin-ID:-Coin-Value-Identifier-us?id=687&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": false,
-      "monthly_price_num": 0.0,
-      "source_file": "coin-id-coin-value-identifier-1665672552.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/coin-id-coin-value-identifier-1665672552.md"
-    },
-    {
       "app_name": "Stemz: remover vocal audio pro",
       "app_id": 1596495598,
       "developer": "MWM",
@@ -26585,39 +26353,6 @@
       "monthly_price_num": 0.0,
       "source_file": "stemz-remover-vocal-audio-pro-1596495598.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/stemz-remover-vocal-audio-pro-1596495598.md"
-    },
-    {
-      "app_name": "Solvo: AI Homework Helper",
-      "app_id": 6447069698,
-      "developer": "AIBY",
-      "category": "Education",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$19.50K",
-      "mrr_num": 0.0195,
-      "rating": 4.62,
-      "versions_count": 1,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Solvo:-AI-Homework-Helper-us?id=604&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "solvo-ai-homework-helper-6447069698.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/solvo-ai-homework-helper-6447069698.md"
     },
     {
       "app_name": "Zigazoo",
@@ -33107,40 +32842,6 @@
       "monthly_price_num": 9.99,
       "source_file": "heartfit-heart-rate-monitor-6443872496.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/heartfit-heart-rate-monitor-6443872496.md"
-    },
-    {
-      "app_name": "Plantum - AI Plant Identifier",
-      "app_id": 1476047194,
-      "developer": "AIBY",
-      "category": "Education",
-      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall",
-      "pricing_model": "2 offer sets across week, year",
-      "mrr": "$11.73K",
-      "mrr_num": 0.01173,
-      "rating": 4.58,
-      "versions_count": 4,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$34.99",
-            "$19.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Plantum---AI-Plant-Identifier-us?id=369&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": false,
-      "monthly_price_num": 0.0,
-      "source_file": "plantum-ai-plant-identifier-1476047194.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/plantum-ai-plant-identifier-1476047194.md"
     },
     {
       "app_name": "Authenticator App ©",
@@ -40865,39 +40566,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/cocomelon-learn-abcs-and-123s-6498924680.md"
     },
     {
-      "app_name": "InPulse - Heart Rate Monitor",
-      "app_id": 1489944782,
-      "developer": "AIBY",
-      "category": "Health & Fitness",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$7.32K",
-      "mrr_num": 0.00732,
-      "rating": 4.64,
-      "versions_count": 2,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/InPulse---Heart-Rate-Monitor-us?id=164&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "inpulse-heart-rate-monitor-1489944782.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/inpulse-heart-rate-monitor-1489944782.md"
-    },
-    {
       "app_name": "Shaadi.com Matrimony App",
       "app_id": 480093204,
       "developer": "People Interactive (I) Pvt. Ltd.",
@@ -44447,47 +44115,6 @@
       "monthly_price_num": 0.0,
       "source_file": "drama-pops-reel-shorts-tv-6503891345.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/drama-pops-reel-shorts-tv-6503891345.md"
-    },
-    {
-      "app_name": "Milestone - Book Summaries",
-      "app_id": 6479528346,
-      "developer": "AIBY",
-      "category": "Education",
-      "paywall_type": "Free Trial - Soft Paywall, No Free Trial - Soft Paywall",
-      "pricing_model": "5 offer sets across week, month, year",
-      "mrr": "$5.67K",
-      "mrr_num": 0.00567,
-      "rating": 4.7,
-      "versions_count": 1,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "month",
-          "prices": [
-            "$12.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$49.99",
-            "$39.99",
-            "$89.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Milestone---Book-Summaries-us?id=1951965&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": false,
-      "monthly_price_num": 12.99,
-      "source_file": "milestone-book-summaries-6479528346.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/milestone-book-summaries-6479528346.md"
     },
     {
       "app_name": "Camera Math Solver - UpStudy",
@@ -51599,45 +51226,6 @@
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/tencent-video-1492898204.md"
     },
     {
-      "app_name": "AI Photo Generator: ARTA",
-      "app_id": 1642969698,
-      "developer": "AIBY",
-      "category": "Photo & Video",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "2 offer sets across week, year, one-time purchase",
-      "mrr": "$3.50K",
-      "mrr_num": 0.0035,
-      "rating": 4.3,
-      "versions_count": 3,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        },
-        {
-          "period": "one-time purchase",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/AI-Photo-Generator:-ARTA-us?id=515&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "ai-photo-generator-arta-1642969698.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/ai-photo-generator-arta-1642969698.md"
-    },
-    {
       "app_name": "Cast Web Videos to TV - iWebTV",
       "app_id": 999462129,
       "developer": "Swishly inc",
@@ -51953,39 +51541,6 @@
       "monthly_price_num": 0.0,
       "source_file": "noaa-weather-radar-and-forecast-6503937276.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/noaa-weather-radar-and-forecast-6503937276.md"
-    },
-    {
-      "app_name": "Plant Guru - Plant Care Guide",
-      "app_id": 6469519481,
-      "developer": "AIBY",
-      "category": "Education",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "1 offer set across week, year",
-      "mrr": "$3.43K",
-      "mrr_num": 0.00343,
-      "rating": 4.44,
-      "versions_count": 1,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$6.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$39.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Plant-Guru---Plant-Care-Guide-us?id=18978&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "plant-guru-plant-care-guide-6469519481.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/plant-guru-plant-care-guide-6469519481.md"
     },
     {
       "app_name": "Star Walk 2 Plus: Live Sky Map",
@@ -54506,41 +54061,6 @@
       "monthly_price_num": 0.0,
       "source_file": "miracast-6471735942.md",
       "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/miracast-6471735942.md"
-    },
-    {
-      "app_name": "Themify - Widget & Icon Themes",
-      "app_id": 1534126062,
-      "developer": "AIBY",
-      "category": "Graphics & Design",
-      "paywall_type": "Free Trial - Soft Paywall",
-      "pricing_model": "2 offer sets across week, year",
-      "mrr": "$2.89K",
-      "mrr_num": 0.00289,
-      "rating": 4.56,
-      "versions_count": 4,
-      "offers": [
-        {
-          "period": "week",
-          "prices": [
-            "$5.99",
-            "$4.99"
-          ]
-        },
-        {
-          "period": "year",
-          "prices": [
-            "$29.99",
-            "$9.99"
-          ]
-        }
-      ],
-      "screenshots_count": 0,
-      "onboarding_flows_count": 0,
-      "app_detail_url": "https://www.paywallpro.app/apps/Themify---Widget-&-Icon-Themes-us?id=445&utm_source=github&utm_medium=open_dataset&utm_campaign=paywall_gallery",
-      "has_free_trial": true,
-      "monthly_price_num": 0.0,
-      "source_file": "themify-widget-and-icon-themes-1534126062.md",
-      "github_url": "https://github.com/paywallpro/paywall-gallery/blob/main/apps/themify-widget-and-icon-themes-1534126062.md"
     },
     {
       "app_name": "FancyNovel-eBooks&Webstories",
